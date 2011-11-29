@@ -2,6 +2,8 @@ In order to compile OpenMC, you must use a compiler which supports the following
 
 ## Fortran 2003
 
+* Intrinsic modules
+  * [ISO_FORTRAN_ENV](http://gcc.gnu.org/onlinedocs/gfortran/ISO_005fFORTRAN_005fENV.html)
 * Intrinsic procedures
   * [COMMAND_ARGUMENT_COUNT](http://gcc.gnu.org/onlinedocs/gfortran/COMMAND_005fARGUMENT_005fCOUNT.html)
   * [GET_COMMAND_ARGUMENT](http://gcc.gnu.org/onlinedocs/gfortran/GET_005fCOMMAND_005fARGUMENT.html)
