@@ -1,4 +1,4 @@
-# Fortran 2003
+## Fortran 2003
 
 * Intrinsic procedures
   * COMMAND_ARGUMENT_COUNT
@@ -7,7 +7,7 @@
   * MOVE_ALLOC
 * Recursive I/O
 
-# Fortran 2008
+## Fortran 2008
 
 * Intrinsic procedures
   * ERFC
