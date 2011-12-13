@@ -8,4 +8,5 @@ Linux (Ubuntu)   gfortran 4.6.1
 Linux (Ubuntu)   PGI 11.10
 Linux (SuSE)     Cray 7.3.4
 Linux (SuSE)     IBM XL 11.1
+Mac OS X         gfortran 4.6.2
 ================ =================
