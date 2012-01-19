@@ -2,6 +2,8 @@
 
 With any large scale code, it is important to ensure that the physics modeling is being performed correctly. This is usually done by comparison of results to experimentally known values. As a first step, we would like to build all 119 problems in the MCNP Extended Criticality Benchmark Suite as well as a few other important benchmark models.
 
+Another important aspect of validating a code is to make sure that mistakes in user input are handled gracefully, i.e. a useful error message is output instead of a segmentation fault or other exception. We need someone to go through user input "trying" to break the code in order to see what problems arise.
+
 ## Generation of ENDF/B-VII.1 Cross Sections
 
 Currently, we rely on cross sections distributed with MCNP or SERPENT. It would be nice to generate our own cross section set using NJOY with the latest ENDF/B-VII.1 data.
@@ -19,3 +21,7 @@ The capability to calculate cell volumes is both an essential and non-trivial ca
 3. All others (which must be calculated stochastically)
 
 The algorithm for calculating cell volumes is outlined in LA-8113-MS.
+
+## MITR Model Construction
+
+The geometry capabilities in OpenMC are almost to the point of being able to model the MITR. This project would have the student build a model of the MITR using the MCNP model as a starting point.
