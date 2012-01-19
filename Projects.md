@@ -10,7 +10,7 @@ Currently, we rely on cross sections distributed with MCNP or SERPENT. It would 
 
 ## Calculation of Kinetics Parameters
 
-Many users need the capability to calculate the effective delayed neutron fraction and the mean generation time, two important parameters in kinetics. This project will involve implementing a method to calculate these parameters.
+Many users of Monte Carlo codes need the capability to calculate the effective delayed neutron fraction and the mean generation time, two important parameters in kinetics. This project will involve implementing a method to calculate these parameters.
 
 ## Automatic Determination of Cell Volumes
 
