@@ -25,3 +25,7 @@ The algorithm for calculating cell volumes is outlined in LA-8113-MS.
 ## MITR Model Construction
 
 The geometry capabilities in OpenMC are almost to the point of being able to model the MITR. This project would have the student build a model of the MITR using the MCNP model as a starting point.
+
+## Windows Port
+
+So far we have only tested on Linux and Mac OS X. It would be nice to get OpenMC running on Windows to see if any issues arise.
