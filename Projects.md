@@ -8,9 +8,13 @@ Another important aspect of validating a code is to make sure that mistakes in u
 
 Currently, we rely on cross sections distributed with MCNP or SERPENT. It would be nice to generate our own cross section set using NJOY with the latest ENDF/B-VII.1 data.
 
+## Geometry Enhancements
+
+There are a variety of enhancements to be made in the handling of geometry, namely: support for hexagonal lattices, non-simple cells, universe transformations, and void cells.
+
 ## Calculation of Kinetics Parameters
 
-Many users of Monte Carlo codes need the capability to calculate the effective delayed neutron fraction and the mean generation time, two important parameters in kinetics. This project will involve implementing a method to calculate these parameters.
+Many users of Monte Carlo codes need the capability to calculate the effective delayed neutron fraction, the prompt neutron removal time, and the mean generation time. This project will involve implementing a method to calculate these parameters.
 
 ## Automatic Determination of Cell Volumes
 
