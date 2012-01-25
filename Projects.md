@@ -16,6 +16,10 @@ There are a variety of enhancements to be made in the handling of geometry, name
 
 Many users of Monte Carlo codes need the capability to calculate the effective delayed neutron fraction, the prompt neutron removal time, and the mean generation time. This project will involve implementing a method to calculate these parameters.
 
+## Rewrite XML parser
+
+Currently, OpenMC parses XML input files using the xml-fortran system developed by Arjen Markus. One of the downsides of this system is that it relies on a fixed template for each file rather than a standard API for processing the file like DOM or SAX. This project will involve writing a DOM or SAX parser in Fortran that can be used by OpenMC or other projects.
+
 ## Automatic Determination of Cell Volumes
 
 The capability to calculate cell volumes is both an essential and non-trivial capability. It can generally be broken down into three types of calculations:
