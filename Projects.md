@@ -37,3 +37,7 @@ The geometry capabilities in OpenMC are almost to the point of being able to mod
 ## Windows Port
 
 So far we have only tested on Linux and Mac OS X. It would be nice to get OpenMC running on Windows to see if any issues arise.
+
+## Tracking on Mesh Geometry
+
+This could possibly be done through MOAB/DAGMC.
