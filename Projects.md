@@ -10,7 +10,7 @@ Currently, we rely on cross sections distributed with MCNP or SERPENT. It would 
 
 ## Geometry Enhancements
 
-There are a variety of enhancements to be made in the handling of geometry, namely: support for hexagonal lattices, non-simple cells, universe transformations, and void cells.
+There are a variety of enhancements to be made in the handling of geometry, namely: support for hexagonal lattices, non-simple cells, and universe transformations.
 
 ## Calculation of Kinetics Parameters
 
