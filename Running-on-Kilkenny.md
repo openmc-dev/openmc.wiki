@@ -26,7 +26,7 @@ In order to run a simulation on kilkenny, you will need to submit a job through 
     export MODEL=/home/romano/benchmarks/mc-performance/openmc
     
     # Run OpenMC with the specified number of processors
-    /opt/mpich2/1.5b2-gnu/bin/mpiexec -rmk pbs $OPENMC $MODEL
+    /opt/mpich2/1.5rc3-intel/bin/mpiexec -rmk pbs $OPENMC $MODEL
 
 This file would submit a job for 32 processors for 12 hours. If the actual time of the job exceeds 12 hours, it will be killed. You just need to replace the MODEL variable with the directory containing your XML input files. If the name of your pbs file is openmc.pbs, you then submit it with the command:
 
