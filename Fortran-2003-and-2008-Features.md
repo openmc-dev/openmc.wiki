@@ -10,6 +10,7 @@ In order to compile OpenMC, you must use a compiler which supports the following
   * [GET_ENVIRONMENT_VARIABLE](http://gcc.gnu.org/onlinedocs/gfortran/GET_005fENVIRONMENT_005fVARIABLE.html)
   * [MOVE_ALLOC](http://gcc.gnu.org/onlinedocs/gfortran/MOVE_005fALLOC.html)
 * Recursive I/O
+* Type-bound procedures
 
 ## Fortran 2008
 
