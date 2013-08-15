@@ -42,10 +42,6 @@ Many users of Monte Carlo codes need the capability to calculate the effective d
 
 Currently, we rely on cross sections distributed with MCNP or SERPENT. It would be nice to generate our own cross section set using NJOY with the latest ENDF/B-VII.1 data.
 
-### Rewrite XML parser
-
-Currently, OpenMC parses XML input files using the xml-fortran system developed by Arjen Markus. One of the downsides of this system is that it relies on a fixed template for each file rather than a standard API for processing the file like DOM or SAX. This project will involve writing a DOM or SAX parser in Fortran that can be used by OpenMC or other projects.
-
 ### Automatic Determination of Cell Volumes
 
 The capability to calculate cell volumes is both an essential and non-trivial capability. It can generally be broken down into three types of calculations:
