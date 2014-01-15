@@ -17,3 +17,4 @@ In order to compile OpenMC, you must use a compiler which supports the following
 * Intrinsic procedures
   * [ERFC](http://gcc.gnu.org/onlinedocs/gfortran/ERFC.html)
   * [STORAGE_SIZE](http://gcc.gnu.org/onlinedocs/gfortran/STORAGE_005fSIZE.html)
+* ERROR STOP statement
