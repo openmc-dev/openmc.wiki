@@ -11,6 +11,7 @@ In order to compile OpenMC, you must use a compiler which supports the following
   * [MOVE_ALLOC](http://gcc.gnu.org/onlinedocs/gfortran/MOVE_005fALLOC.html)
 * Recursive I/O
 * Type-bound procedures
+* Array constructors using [...] instead of (/.../)
 
 ## Fortran 2008
 
