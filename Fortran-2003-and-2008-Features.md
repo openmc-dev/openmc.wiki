@@ -1,4 +1,4 @@
-In order to compile OpenMC, you must use a compiler which supports the following Fortran 2003/2008 features. Most modern compilers completely implement Fortran 95 and at least a subset of Fortran 2003 and 2008. The latest Intel, gfortran, and PGI compilers are known to support all of the following features.
+In order to compile OpenMC, you must use a compiler which supports the following Fortran 2003/2008 features. Most modern compilers completely implement Fortran 95 and at least a subset of Fortran 2003 and 2008.
 
 ## Fortran 2003
 
