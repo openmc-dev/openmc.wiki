@@ -48,8 +48,4 @@ This could possibly be done through MOAB/DAGMC.
 
 ### Autodocumentation via sphinx-fortran-extension
 
-### Hexagonal Lattice Capability
-
-Currently, OpenMC only supports rectangular lattices. This project would involve implementing the capability to model hexagonal lattice structures.
-
 ### CMFD via Direct Sparse Matrix Solve
