@@ -28,8 +28,6 @@ Many users of Monte Carlo codes need the capability to calculate the effective d
 
 ### CMFD Adjoint Kinetics Parameters
 
-### Logarithmic Mapped Energy Grid
-
 ## Large Effort
 
 ### Automatic Determination of Cell Volumes
