@@ -6,11 +6,21 @@
 - [Modeling a CANDU Bundle](https://nbviewer.jupyter.org/github/openmc-dev/openmc/blob/develop/examples/jupyter/candu.ipynb)
 - [Using CAD-Based Geometries](https://nbviewer.jupyter.org/github/openmc-dev/openmc/blob/develop/examples/jupyter/cad-based-geometry.ipynb)
 
+## Reactor Examples
+
+- [BWR](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/BWR.ipynb)
+- [RBMK](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/RBMW.ipynb)
+- [SFR](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/SFR.ipynb)
+- [TRIGA](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/TRIGA.ipynb)
+- [VHTR](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/VHTR.ipynb)
+- [VVER](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/VVER.ipynb)
+
 # Post Processing
 
 - [Basic Post Processing](https://nbviewer.jupyter.org/github/openmc-dev/openmc/blob/develop/examples/jupyter/post-processing.ipynb)
 - [Pandas Dataframes](https://nbviewer.jupyter.org/github/openmc-dev/openmc/blob/develop/examples/jupyter/pandas-dataframes.ipynb)
 - [Tally Arithmetic](https://nbviewer.jupyter.org/github/openmc-dev/openmc/blob/develop/examples/jupyter/tally-arithmetic.ipynb)
+- [Distributed Cell Tally Visualization](https://nbviewer.jupyter.org/gist/paulromano/f2fbf3d4731e324b6f5ab31ef3fcaa26)
 
 # Nuclear Data
 
@@ -23,6 +33,8 @@
 - [Functional Expansions](https://nbviewer.jupyter.org/github/openmc-dev/openmc/blob/develop/examples/jupyter/expansion-filters.ipynb)
 - [Criticality Search](https://nbviewer.jupyter.org/github/openmc-dev/openmc/blob/develop/examples/jupyter/search.ipynb)
 - [Pincell Depletion](https://nbviewer.jupyter.org/github/openmc-dev/openmc/blob/develop/examples/jupyter/pincell_depletion.ipynb)
+- [Source Convergence](https://nbviewer.jupyter.org/github/paulromano/cnl-workshop/blob/master/notebooks/07-convergence/Solution/SourceConvergence.ipynb)
+- [Stochastic Volume Calculations](https://nbviewer.jupyter.org/github/paulromano/cnl-workshop/blob/master/notebooks/11-volume/Solution/VolumeCalculations.ipynb)
 
 # Multigroup Cross Section Generation
 
