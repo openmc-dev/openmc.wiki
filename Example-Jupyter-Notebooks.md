@@ -15,7 +15,7 @@
 - [VHTR](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/VHTR.ipynb)
 - [VVER](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/VVER.ipynb)
 
-# Post Processing
+# Tallies and Visualization
 
 - [Basic Post Processing](https://nbviewer.jupyter.org/github/openmc-dev/openmc/blob/develop/examples/jupyter/post-processing.ipynb)
 - [Pandas Dataframes](https://nbviewer.jupyter.org/github/openmc-dev/openmc/blob/develop/examples/jupyter/pandas-dataframes.ipynb)
