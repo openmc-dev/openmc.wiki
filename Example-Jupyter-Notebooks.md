@@ -15,6 +15,10 @@
 - [VHTR](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/VHTR.ipynb)
 - [VVER](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/VVER.ipynb)
 
+## Other Examples
+
+- [CAD-based Tokamak using Paramak](https://github.com/Shimwell/fusion_example_for_openmc_using_paramak)
+
 # Tallies and Visualization
 
 - [Basic Post Processing](https://nbviewer.jupyter.org/github/openmc-dev/openmc/blob/develop/examples/jupyter/post-processing.ipynb)
