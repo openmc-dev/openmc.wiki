@@ -9,7 +9,7 @@
 ## Reactor Examples
 
 - [BWR](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/BWR.ipynb)
-- [RBMK](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/RBMW.ipynb)
+- [RBMK](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/RBMK.ipynb)
 - [SFR](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/SFR.ipynb)
 - [TRIGA](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/TRIGA.ipynb)
 - [VHTR](https://nbviewer.jupyter.org/github/mit-crpg/openmc-reactor-examples/blob/main/VHTR.ipynb)
