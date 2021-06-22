@@ -24,6 +24,7 @@
 - [Basic Post Processing](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/post-processing.ipynb)
 - [Pandas Dataframes](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/pandas-dataframes.ipynb)
 - [Tally Arithmetic](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/tally-arithmetic.ipynb)
+- [Flux Spectrum](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/flux-spectrum.ipynb)
 - [Distributed Cell Tally Visualization](https://nbviewer.jupyter.org/gist/paulromano/f2fbf3d4731e324b6f5ab31ef3fcaa26)
 
 # Nuclear Data
