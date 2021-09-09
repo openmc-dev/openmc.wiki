@@ -37,7 +37,7 @@
 - [Using the C/C++ API](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/capi.ipynb)
 - [Functional Expansions](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/expansion-filters.ipynb)
 - [Criticality Search](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/search.ipynb)
-- [Pincell Depletion](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/depletion.ipynb)
+- [Depletion](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/depletion.ipynb)
 - [Source Convergence](https://nbviewer.jupyter.org/github/paulromano/cnl-workshop/blob/master/notebooks/07-convergence/Solution/SourceConvergence.ipynb)
 - [Stochastic Volume Calculations](https://nbviewer.jupyter.org/github/paulromano/cnl-workshop/blob/master/notebooks/11-volume/Solution/VolumeCalculations.ipynb)
 
