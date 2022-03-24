@@ -17,7 +17,8 @@
 
 ## Other Examples
 
-- [CAD-based Tokamak using Paramak](https://github.com/Shimwell/fusion_example_for_openmc_using_paramak)
+- [CAD-based magnetic confinement fusion (Tokamak) using Paramak](https://github.com/fusion-energy/magnetic_fusion_openmc_dagmc_paramak_example)
+- [CAD-based inertial confinement fusion using Paramak](https://github.com/fusion-energy/inertial_fusion_openmc_dagmc_paramak_example)
 
 # Tallies and Visualization
 
