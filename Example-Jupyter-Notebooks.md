@@ -49,7 +49,7 @@
 - [Multigroup Cross Section Generation Part II: Advanced Features](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/mgxs-part-ii.ipynb)
 - [Multigroup Cross Section Generation Part III: Libraries](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/mgxs-part-iii.ipynb)
 - [Multigroup (Delayed) Cross Section Generation Part I: Introduction](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/mdgxs-part-i.ipynb)
-- [Multigroup (Delayed) Cross Section Generation Part II: Advanced Features](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/mgxs-part-ii.ipynb)
+- [Multigroup (Delayed) Cross Section Generation Part II: Advanced Features](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/mdgxs-part-ii.ipynb)
 
 # Multigroup Mode
 
@@ -60,4 +60,4 @@
 # Unstructured Mesh
 
 - [Unstructured Mesh: Introduction](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/unstructured-mesh-part-i.ipynb)
-- [Unstructured Mesh: Tallies with CAD and Point Cloud Visualization](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/unstructured-mesh-part-i.ipynb)
+- [Unstructured Mesh: Tallies with CAD and Point Cloud Visualization](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/unstructured-mesh-part-ii.ipynb)
