@@ -61,3 +61,6 @@
 
 - [Unstructured Mesh: Introduction](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/unstructured-mesh-part-i.ipynb)
 - [Unstructured Mesh: Tallies with CAD and Point Cloud Visualization](https://nbviewer.jupyter.org/github/openmc-dev/openmc-notebooks/blob/main/unstructured-mesh-part-ii.ipynb)
+
+# Fusion Neutronics
+- [Fusion Energy Neutronics Workshop](https://fusion-energy.github.io/neutronics-workshop/docs/index.html)
